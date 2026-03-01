@@ -15,7 +15,11 @@ Nip/
 ├── store.go        ← in-memory store (users, posts, follows)
 ├── auth.go         ← SignUp
 ├── post.go         ← Create post
-└── timeline.go     ← build and print timelines
+├── timeline.go     ← build and print timelines
+├── store_test.go
+├── post_test.go
+├── auth_test.go
+└── timeline_test.go
 ```
 
 ## How to run
@@ -31,4 +35,12 @@ Or skip the binary and just:
 
 ```bash
 go run .
+```
+
+## How to run the tests
+
+From the project root:
+
+```bash
+go test ./...
 ```
