@@ -1,6 +1,6 @@
 # Nip
 
-A small microblogging engine similar to Twitter. You sign up with email or SMS for OTP, follow people, post, get timelines. Mentions send a fake push notification, and if you add `#NipNip` to a post it shows up on everyone’s timeline.
+A small microblogging engine similar to Twitter. You sign up with email or SMS for OTP, follow people, post, get timelines. Mentions send notification, and if you add `#NipNip` to a post it shows up on everyone’s timeline.
 
 Written in **Go**, using only the standard library.
 
